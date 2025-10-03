@@ -1,0 +1,14 @@
+{
+    "module": "E-Signature",
+    "name": "E-Signature",
+    "description": "E-Signature capabilities for EspoCRM.",
+    "author": "Anthony Andriano",
+    "bundled": true,
+    "acceptableVersions": [
+        ">=9.1.0"
+    ],
+    "php": [
+        ">=8.2"
+    ],
+    "scripts": []
+}
